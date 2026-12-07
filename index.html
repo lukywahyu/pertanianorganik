@@ -1,0 +1,1359 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Penyuluhan Pertanian Organik | Siti Mutiara Febriyanti - Polbangtan Bogor</title>
+  <meta name="description" content="Media edukasi dan penyuluhan pertanian organik berkelanjutan oleh Siti Mutiara Febriyanti, Mahasiswa Prodi Penyuluhan Pertanian Berkelanjutan, Polbangtan Bogor." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #1b5e20;
+      --primary-light: #2e7d32;
+      --primary-soft: #e8f5e9;
+      --accent: #f59e0b;
+      --bg: #f8faf8;
+      --surface: #ffffff;
+      --text: #1f2937;
+      --text-muted: #4b5563;
+      --border: #e5e7eb;
+      --shadow: 0 10px 25px -5px rgba(27, 94, 32, 0.08);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--primary);
+    }
+
+    .brand-badge {
+      background: var(--primary);
+      color: #fff;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      display: grid;
+      place-items: center;
+      font-size: 1rem;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    nav a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    .nav-cta {
+      background: var(--primary);
+      color: #fff !important;
+      padding: 0.55rem 1.1rem;
+      border-radius: 99px;
+    }
+
+    .nav-cta:hover {
+      background: var(--primary-light);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.7rem;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4rem 0 3.5rem;
+      background: linear-gradient(135deg, #edf7ed 0%, #f8faf8 65%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 0.4rem 0.9rem;
+      border-radius: 99px;
+      margin-bottom: 1rem;
+      border: 1px solid #c8e6c9;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 3.6vw, 2.85rem);
+      line-height: 1.2;
+      font-weight: 800;
+      color: #111827;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 span {
+      color: var(--primary);
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1.03rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.8rem 1.4rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s, background 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-light);
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--primary);
+      border: 1.5px solid var(--primary);
+    }
+
+    .hero-img-box {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 5px solid #fff;
+    }
+
+    .hero-img-box img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+    }
+
+    .hero-caption {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      right: 12px;
+      background: rgba(17, 24, 39, 0.78);
+      color: #fff;
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      font-size: 0.85rem;
+    }
+
+    /* Section General */
+    section {
+      padding: 4rem 0;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 2.75rem;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+      font-weight: 800;
+      color: #111827;
+      margin-bottom: 0.6rem;
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+    }
+
+    /* Pilar / Manfaat */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .pillar-card {
+      background: var(--surface);
+      padding: 1.5rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .pillar-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-size: 1.35rem;
+      margin-bottom: 1rem;
+    }
+
+    .pillar-card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .pillar-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Materi Panduan */
+    .guides-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .guide-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .guide-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+    }
+
+    .guide-body {
+      padding: 1.5rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .guide-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      align-self: flex-start;
+      margin-bottom: 0.75rem;
+    }
+
+    .guide-body h3 {
+      font-size: 1.18rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .guide-body p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 1.25rem;
+      flex: 1;
+    }
+
+    .btn-detail {
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 0.65rem 1rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      border: none;
+      cursor: pointer;
+      text-align: center;
+      transition: background 0.2s;
+    }
+
+    .btn-detail:hover {
+      background: #c8e6c9;
+    }
+
+    /* Penyuluhan & Profil */
+    .profile-section {
+      background: #fff;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .profile-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .extension-photo {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .extension-photo img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+    }
+
+    .counselor-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+    }
+
+    .counselor-top {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .counselor-top img {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--primary);
+      flex-shrink: 0;
+    }
+
+    .counselor-top h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+    }
+
+    .counselor-top span {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .counselor-card p {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .wa-btn {
+      background: #16a34a;
+      color: #fff;
+    }
+
+    .ig-btn {
+      background: #fdf2f8;
+      color: #be185d;
+      border: 1px solid #fbcfe8;
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      padding: 1.15rem 1.35rem;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 1.35rem 1.2rem;
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      border-top: 1px solid #f3f4f6;
+      padding-top: 0.85rem;
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    /* Konsultasi Form */
+    .consult-box {
+      background: linear-gradient(135deg, #1b5e20, #2e7d32);
+      color: #fff;
+      border-radius: 18px;
+      padding: 2.5rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .consult-box h2 {
+      font-size: 1.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .consult-box p {
+      opacity: 0.92;
+      font-size: 0.95rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .consult-form {
+      background: #fff;
+      color: var(--text);
+      padding: 1.5rem;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .consult-form input,
+    .consult-form select,
+    .consult-form textarea {
+      width: 100%;
+      padding: 0.72rem 0.9rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+
+    .consult-form button {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 0.8rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, 0.65);
+      display: none;
+      place-items: center;
+      padding: 1rem;
+      z-index: 200;
+    }
+
+    .modal-backdrop.open {
+      display: grid;
+    }
+
+    .modal-card {
+      background: #fff;
+      max-width: 620px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      border-radius: 16px;
+      padding: 1.75rem;
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      background: #f3f4f6;
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .modal-card h3 {
+      color: var(--primary);
+      font-size: 1.35rem;
+      margin-bottom: 0.75rem;
+      padding-right: 2rem;
+    }
+
+    .modal-card h4 {
+      margin-top: 1rem;
+      margin-bottom: 0.4rem;
+      font-size: 1rem;
+    }
+
+    .modal-card ol, .modal-card ul {
+      padding-left: 1.25rem;
+      color: var(--text-muted);
+      font-size: 0.93rem;
+    }
+
+    .modal-card li {
+      margin-bottom: 0.4rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #111827;
+      color: #d1d5db;
+      padding: 2.5rem 0;
+      font-size: 0.9rem;
+    }
+
+    .footer-flex {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .footer-flex strong {
+      color: #fff;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid,
+      .profile-grid,
+      .consult-box {
+        grid-template-columns: 1fr;
+      }
+
+      nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 65px;
+        right: 5%;
+        background: #fff;
+        padding: 1rem 1.5rem;
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+        border: 1px solid var(--border);
+      }
+
+      nav ul.show {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+    }
+
+
+    /* =========================================
+       ENHANCED UI, MOTION & ACCESSIBILITY
+    ========================================= */
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 88px;
+    }
+
+    header {
+      transition: box-shadow 0.3s ease, background 0.3s ease;
+    }
+
+    header.scrolled {
+      box-shadow: 0 8px 28px rgba(17, 24, 39, 0.09);
+      background: rgba(255, 255, 255, 0.97);
+    }
+
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 0;
+      height: 4px;
+      z-index: 1000;
+      background: linear-gradient(90deg, #1b5e20, #81c784, #f59e0b);
+      transition: width 0.08s linear;
+    }
+
+    .hero-img-box {
+      animation: heroFloat 6s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    .hero .pill {
+      animation: fadeDown 0.7s ease both;
+    }
+
+    .hero h1 {
+      animation: fadeUp 0.8s 0.12s ease both;
+    }
+
+    .hero p {
+      animation: fadeUp 0.8s 0.24s ease both;
+    }
+
+    .hero .btn-group {
+      animation: fadeUp 0.8s 0.36s ease both;
+    }
+
+    @keyframes heroFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-9px); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(22px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .pillar-card,
+    .guide-card,
+    .counselor-card,
+    .extension-photo {
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    .pillar-card:hover,
+    .guide-card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 18px 38px rgba(27, 94, 32, 0.14);
+      border-color: #a5d6a7;
+    }
+
+    .pillar-icon {
+      transition: transform 0.35s ease;
+    }
+
+    .pillar-card:hover .pillar-icon {
+      transform: scale(1.1) rotate(-7deg);
+    }
+
+    .guide-card img {
+      transition: transform 0.55s ease;
+    }
+
+    .guide-card:hover img {
+      transform: scale(1.045);
+    }
+
+    .btn,
+    .btn-detail,
+    .social-btn,
+    .consult-form button {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    }
+
+    .btn:hover,
+    .btn-detail:hover,
+    .social-btn:hover,
+    .consult-form button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(27, 94, 32, 0.16);
+    }
+
+    .faq-item {
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .faq-item.active {
+      border-color: #a5d6a7;
+      box-shadow: 0 8px 22px rgba(27, 94, 32, 0.07);
+    }
+
+    .faq-question span:last-child {
+      display: inline-block;
+      transition: transform 0.25s ease;
+    }
+
+    .faq-item.active .faq-question span:last-child {
+      transform: rotate(45deg);
+    }
+
+    .modal-backdrop {
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .modal-backdrop.open {
+      opacity: 1;
+    }
+
+    .modal-card {
+      opacity: 0;
+      transform: translateY(18px) scale(0.98);
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .modal-backdrop.open .modal-card {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .back-to-top {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 150;
+      width: 46px;
+      height: 46px;
+      border: 0;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-size: 1.5rem;
+      line-height: 1;
+      cursor: pointer;
+      box-shadow: 0 8px 22px rgba(27, 94, 32, 0.22);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(12px);
+      transition: opacity 0.25s ease, visibility 0.25s ease,
+                  transform 0.25s ease, background 0.25s ease;
+    }
+
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .back-to-top:hover {
+      background: var(--primary-light);
+      transform: translateY(-4px);
+    }
+
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 3px solid rgba(245, 158, 11, 0.75);
+      outline-offset: 3px;
+    }
+
+    @media (max-width: 600px) {
+      .hero { padding: 2.8rem 0 2.5rem; }
+      section { padding: 3rem 0; }
+      .hero-img-box img { height: 270px; }
+      .consult-box { padding: 1.5rem; }
+      .back-to-top { right: 16px; bottom: 16px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+      .hero-img-box { animation: none; }
+    }
+
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header / Navigasi -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <span class="brand-badge">🌱</span>
+        <span>TaniOrganik.id</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu" aria-expanded="false" aria-controls="navMenu">☰</button>
+      <nav>
+        <ul id="navMenu">
+          <li><a href="#manfaat">Prinsip Organik</a></li>
+          <li><a href="#panduan">Panduan Praktis</a></li>
+          <li><a href="#penyuluh">Profil Penyuluh</a></li>
+          <li><a href="#faq">Tanya Jawab</a></li>
+          <li><a href="#konsultasi" class="nav-cta">Konsultasi</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="pill">Media Penyuluhan Pertanian Berkelanjutan</span>
+        <h1>Mewujudkan Pertanian Sehat & Lestari Melalui <span>Budidaya Organik</span></h1>
+        <p>
+          Platform edukasi praktis bagi petani dan masyarakat untuk beralih ke sistem pertanian ramah lingkungan—mulai dari pembuatan kompos mandiri, pestisida nabati, hingga pengelolaan ekosistem lahan berkelanjutan.
+        </p>
+        <div class="btn-group">
+          <a href="#panduan" class="btn btn-primary">Pelajari Panduan Teknis</a>
+          <a href="https://wa.me/6283820646808?text=Halo%20Teh%20Mutiara,%20saya%20ingin%20bertanya%20seputar%20pertanian%20organik." target="_blank" rel="noopener" class="btn btn-outline">Diskusi via WhatsApp</a>
+        </div>
+      </div>
+      <div class="hero-img-box">
+        <img src="image/kebun-organik.png" alt="Lahan Kebun Sayuran Organik Subur" />
+        <div class="hero-caption">
+          <strong>Ekosistem Lahan Sehat:</strong> Menjaga kesuburan tanah jangka panjang tanpa ketergantungan bahan kimia sintetis.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 Prinsip Dasar Pertanian Organik -->
+  <section id="manfaat">
+    <div class="container">
+      <div class="section-head">
+        <h2>4 Prinsip Dasar Pertanian Organik</h2>
+        <p>Berdasarkan standar IFOAM, pertanian organik bertumpu pada empat pilar utama demi keberlanjutan alam dan kesejahteraan petani.</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar-card">
+          <div class="pillar-icon">🌍</div>
+          <h3>Prinsip Kesehatan</h3>
+          <p>Menjaga dan meningkatkan kesehatan tanah, tanaman, hewan, dan manusia sebagai satu kesatuan yang tak terpisahkan.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">🌿</div>
+          <h3>Prinsip Ekologi</h3>
+          <p>Bekerja selaras dengan siklus alami ekosistem lokal melalui daur ulang bahan organik dan pelestarian keanekaragaman hayati.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">🤝</div>
+          <h3>Prinsip Keadilan</h3>
+          <p>Membangun hubungan yang adil antara petani, lingkungan, dan konsumen dalam rantai pasok pangan sehat.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">🛡️</div>
+          <h3>Prinsip Perlindungan</h3>
+          <p>Mengelola pertanian secara hati-hati dan bertanggung jawab untuk melindungi generasi sekarang maupun mendatang.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Panduan Praktis Lapangan -->
+  <section id="panduan" style="background: #f1f7f1;">
+    <div class="container">
+      <div class="section-head">
+        <h2>Panduan Praktis Budidaya Organik</h2>
+        <p>Materi penyuluhan aplikatif yang dapat langsung dipraktikkan menggunakan sumber daya lokal di sekitar lahan.</p>
+      </div>
+      <div class="guides-grid">
+        <!-- Card 1 -->
+        <article class="guide-card">
+          <img src="image/pupuk-kompos.png" alt="Pembuatan Pupuk Kompos Organik" loading="lazy" />
+          <div class="guide-body">
+            <span class="guide-tag">Nutrisi Tanah</span>
+            <h3>Pembuatan Pupuk Kompos & POC</h3>
+            <p>Memanfaatkan limbah hijauan kebun dan kotoran ternak terfermentasi untuk memperbaiki struktur fisik, kimia, dan biologi tanah.</p>
+            <button class="btn-detail" onclick="openModal('kompos')">Lihat Langkah Pembuatan →</button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="guide-card">
+          <img src="image/pestisida-nabati.png" alt="Aplikasi Pestisida Nabati" loading="lazy" />
+          <div class="guide-body">
+            <span class="guide-tag">Pengendalian Hama</span>
+            <h3>Pestisida Nabati Ramah Lingkungan</h3>
+            <p>Racikan ekstrak daun mimba, bawang putih, dan serai untuk mengendalikan hama tanpa membunuh musuh alami di lahan.</p>
+            <button class="btn-detail" onclick="openModal('pesnab')">Lihat Resep & Takaran →</button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="guide-card">
+          <img src="image/rotasi-tanaman.jpg" alt="Rotasi Tanaman dan Tumpangsari" loading="lazy" />
+          <div class="guide-body">
+            <span class="guide-tag">Manajemen Lahan</span>
+            <h3>Rotasi Tanaman & Tumpangsari</h3>
+            <p>Mengatur pola tanam bergilir lintas famili dan tanaman refugia untuk memutus siklus hidup organisme pengganggu tanaman (OPT).</p>
+            <button class="btn-detail" onclick="openModal('rotasi')">Lihat Pola Tanam →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profil Penyuluh & Kegiatan Lapangan -->
+  <section id="penyuluh" class="profile-section">
+    <div class="container profile-grid">
+      <div class="extension-photo">
+        <img src="image/kegiatan-penyuluhan.jpg" alt="Kegiatan Penyuluhan Pertanian di Lapangan" loading="lazy" />
+      </div>
+      <div>
+        <span class="pill">Tentang Penyuluh & Media Edukasi</span>
+        <h2 style="font-size: 1.85rem; font-weight: 800; margin-bottom: 0.85rem;">Pendampingan Partisipatif Menuju Pertanian Berkelanjutan</h2>
+        <p style="color: var(--text-muted); margin-bottom: 1.35rem;">
+          Website ini disusun sebagai media diseminasi inovasi pertanian organik dalam rangka tugas perkuliahan Program Studi <strong>Penyuluhan Pertanian Berkelanjutan</strong>, <strong>Politeknik Pembangunan Pertanian (Polbangtan) Bogor</strong>.
+        </p>
+
+        <div class="counselor-card">
+          <div class="counselor-top">
+            <img src="image/profil-mutiara.jpg" alt="Foto Profil Siti Mutiara Febriyanti" loading="lazy" />
+            <div>
+              <h3>Siti Mutiara Febriyanti</h3>
+              <span>Mahasiswa Penyuluhan Pertanian Berkelanjutan</span>
+              <small style="color: var(--text-muted);">Politeknik Pembangunan Pertanian Bogor</small>
+            </div>
+          </div>
+          <p>
+            "Penyuluhan bukan sekadar menyampaikan informasi, tetapi membangun kesadaran dan kemandirian petani untuk mengelola lahannya secara sehat dan berkelanjutan."
+          </p>
+          <div class="social-links">
+            <a href="https://wa.me/6283820646808?s=p" target="_blank" rel="noopener" class="social-btn wa-btn">
+              💬 WhatsApp Penyuluh
+            </a>
+            <a href="https://www.instagram.com/stmutiarafebriyanti_?gwpx=MXd6cGF2djYzOXE3cw==" target="_blank" rel="noopener" class="social-btn ig-btn">
+              📸 @stmutiarafebriyanti_
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>Pertanyaan yang Sering Diajukan Petani (FAQ)</h2>
+        <p>Jawaban singkat atas kendala umum saat memulai masa transisi menuju pertanian organik.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item active">
+          <button class="faq-question">
+            <span>1. Berapa lama masa transisi dari lahan konvensional ke organik?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            Umumnya masa konversi membutuhkan waktu sekitar <strong>12 hingga 24 bulan</strong> untuk tanaman semusim, tergantung riwayat penggunaan pupuk dan pestisida kimia sintetis sebelumnya serta intensitas pemberian bahan organik.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>2. Apakah hasil panen akan langsung menurun di awal masa organik?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            Pada 1–2 musim tanam pertama biasanya terjadi penyesuaian ekosistem tanah. Namun, penurunan dapat ditekan dengan pemberian kompos matang dalam dosis cukup, pupuk hayati (mikoriza/Trichoderma), serta pengelolaan air yang baik.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>3. Bagaimana cara mengendalikan serangan hama mendadak secara organik?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            Terapkan Pengendalian Hama Terpadu (PHT): lakukan pengamatan rutin pagi hari, buang bagian tanaman terserang secara mekanis, pasang perangkap likat kuning, dan semprotkan pestisida nabati pada sore hari.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ruang Konsultasi -->
+  <section id="konsultasi">
+    <div class="container">
+      <div class="consult-box">
+        <div>
+          <h2>Ruang Konsultasi Penyuluhan</h2>
+          <p>
+            Punya kendala seputar kesuburan tanah, pembuatan kompos, atau serangan hama di kebun Anda? Tuliskan pertanyaan Anda, pesan akan langsung terhubung ke WhatsApp penyuluh.
+          </p>
+          <ul style="list-style: none; font-size: 0.92rem; display: grid; gap: 0.45rem;">
+            <li>✅ Respon cepat langsung ke WhatsApp</li>
+            <li>✅ Bisa menyertakan lokasi & jenis komoditas</li>
+            <li>✅ Gratis untuk edukasi & diskusi pertanian</li>
+          </ul>
+        </div>
+        <form class="consult-form" id="waConsultForm">
+          <input type="text" id="namaPenanya" placeholder="Nama Anda / Kelompok Tani" required />
+          <select id="topikKonsultasi" required>
+            <option value="">-- Pilih Topik Konsultasi --</option>
+            <option value="Pembuatan Pupuk Kompos / POC">Pembuatan Pupuk Kompos / POC</option>
+            <option value="Pengendalian Hama & Pestisida Nabati">Pengendalian Hama & Pestisida Nabati</option>
+            <option value="Konversi Lahan ke Organik">Konversi Lahan ke Organik</option>
+            <option value="Diskusi Tugas / Penyuluhan Lainnya">Diskusi Tugas / Penyuluhan Lainnya</option>
+          </select>
+          <textarea id="isiPertanyaan" rows="3" placeholder="Tuliskan pertanyaan atau kondisi lahan Anda..." required></textarea>
+          <button type="submit">Kirim Pertanyaan ke WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-flex">
+      <div>
+        <strong>Siti Mutiara Febriyanti</strong><br />
+        Prodi Penyuluhan Pertanian Berkelanjutan — Politeknik Pembangunan Pertanian (Polbangtan) Bogor
+      </div>
+      <div>
+        <a href="https://wa.me/6283820646808?s=p" target="_blank" rel="noopener">WhatsApp</a> &nbsp;|&nbsp;
+        <a href="https://www.instagram.com/stmutiarafebriyanti_?gwpx=MXd6cGF2djYzOXE3cw==" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Panduan -->
+ <div class="modal-backdrop" id="guideModal" role="dialog" aria-modal="true" aria-label="Detail panduan pertanian">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeModal()" aria-label="Tutup">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas">↑</button>
+
+  <script>
+    // Mobile Menu: accessible open/close behavior
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navMenu.classList.toggle('show');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? 'Tutup Menu' : 'Buka Menu');
+      menuToggle.textContent = isOpen ? '✕' : '☰';
+    });
+
+    // Close mobile menu after choosing a navigation link
+    document.querySelectorAll('#navMenu a').forEach((link) => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('show');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Buka Menu');
+        menuToggle.textContent = '☰';
+      });
+    });
+
+    // FAQ Accordion: one answer open at a time
+    document.querySelectorAll('.faq-question').forEach((btn) => {
+      btn.setAttribute('aria-expanded', String(btn.parentElement.classList.contains('active')));
+
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const wasActive = item.classList.contains('active');
+
+        document.querySelectorAll('.faq-item').forEach((faq) => {
+          faq.classList.remove('active');
+          faq.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+
+        if (!wasActive) {
+          item.classList.add('active');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Konten Detail Panduan (Modal)
+    const guideData = {
+      kompos: `
+        <h3>Panduan Pembuatan Pupuk Kompos Padat</h3>
+        <p style="color:#4b5563;font-size:0.93rem;">Kompos matang membantu menggemburkan tanah dan menyediakan unsur hara makro maupun mikro secara lepas lambat.</p>
+        <h4>Bahan yang Diperlukan:</h4>
+        <ul>
+          <li>Bahan Hijau (kaya Nitrogen): sisa sayuran, rumput segar, daun kacang-kacangan (1 bagian).</li>
+          <li>Bahan Cokelat (kaya Karbon): daun kering, sekam padi, jerami cincang (2 bagian).</li>
+          <li>Kotoran ternak matang (sapi/kambing/ayam) secukupnya.</li>
+          <li>Aktivator mikroorganisme (EM4 / MOL nasi basi) + gula merah & air bersih.</li>
+        </ul>
+        <h4>Langkah Pembuatan:</h4>
+        <ol>
+          <li>Cacah bahan organik hingga ukuran kecil (± 2–5 cm) agar proses pelapukan lebih cepat.</li>
+          <li>Campurkan bahan cokelat, bahan hijau, dan kotoran ternak secara merata.</li>
+          <li>Siram dengan larutan aktivator hingga kelembapan mencapai ± 50% (jika dikepal tidak meneteskan air).</li>
+          <li>Tutup rapat tumpukan menggunakan terpal untuk menjaga suhu fermentasi (45–60°C).</li>
+          <li>Balik tumpukan setiap 7 hari sekali agar aerasi terjaga. Kompos matang dalam 3–4 minggu (berwarna cokelat kehitaman, remah, dan berbau tanah).</li>
+        </ol>
+      `,
+      pesnab: `
+        <h3>Resep Pestisida Nabati Ekstrak Daun Mimba & Bawang Putih</h3>
+        <p style="color:#4b5563;font-size:0.93rem;">Efektif mengusir ulat grayak, kutu daun (aphids), dan thrips tanpa meninggalkan residu berbahaya.</p>
+        <h4>Bahan-Bahan:</h4>
+        <ul>
+          <li>500 gram daun mimba segar (atau daun sirsak/pepaya).</li>
+          <li>100 gram bawang putih & 50 gram serai wangi.</li>
+          <li>1 liter air bersih + 1 sendok teh sabun cuci piring cair (sebagai perekat alami).</li>
+        </ul>
+        <h4>Cara Pembuatan & Aplikasi:</h4>
+        <ol>
+          <li>Haluskan daun mimba, bawang putih, dan serai, lalu rendam dalam 1 liter air selama 24 jam.</li>
+          <li>Saring larutan menggunakan kain halus agar tidak menyumbat nosel tangki semprot.</li>
+          <li>Campurkan 100 ml larutan pekat dengan 1 liter air bersih serta perekat alami.</li>
+          <li>Semprotkan merata pada bagian bawah daun di <strong>sore hari</strong> (pukul 15.30–17.30) agar senyawa aktif tidak cepat menguap terkena sinar matahari.</li>
+        </ol>
+      `,
+      rotasi: `
+        <h3>Pola Rotasi Tanaman & Tanaman Refugia</h3>
+        <p style="color:#4b5563;font-size:0.93rem;">Menanam jenis tanaman yang sama terus-menerus memicu ledakan hama spesifik dan menguras hara tertentu.</p>
+        <h4>Aturan Sederhana Rotasi 4 Kelompok:</h4>
+        <ol>
+          <li><strong>Kelompok Daun:</strong> Sawi, selada, kangkung, bayam (membutuhkan banyak Nitrogen).</li>
+          <li><strong>Kelompok Buah:</strong> Cabai, tomat, terung, mentimun (membutuhkan Fosfor & Kalium).</li>
+          <li><strong>Kelompok Umbi/Akar:</strong> Wortel, lobak, bawang merah (memperbaiki struktur lapisan olah tanah).</li>
+          <li><strong>Kelompok Kacang-kacangan (Legum):</strong> Buncis, kacang panjang, kedelai (mengikat Nitrogen bebas dari udara lewat bintil akar).</li>
+        </ol>
+        <h4>Tips Tambahan:</h4>
+        <ul>
+          <li>Tanam bunga kenikir, marigold (tahi kotok), atau bunga matahari di pinggir bedengan sebagai <strong>refugia</strong> (rumah predator alami hama).</li>
+        </ul>
+      `
+    };
+
+    const modal = document.getElementById('guideModal');
+    const modalContent = document.getElementById('modalContent');
+
+    function openModal(key) {
+      modalContent.innerHTML = guideData[key];
+      modal.classList.add('open');
+    }
+
+    function closeModal() {
+      modal.classList.remove('open');
+    }
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    // =====================================
+    // SCROLL EFFECTS & REVEAL ANIMATION
+    // =====================================
+    const header = document.querySelector('header');
+    const scrollProgress = document.getElementById('scrollProgress');
+    const backToTop = document.getElementById('backToTop');
+
+  function updateScrollUI() {
+      const scrollTop = window.scrollY;
+      const scrollableHeight =
+        document.documentElement.scrollHeight - window.innerHeight;
+      const progress = scrollableHeight > 0
+        ? (scrollTop / scrollableHeight) * 100
+        : 0;
+
+      if (scrollProgress) scrollProgress.style.width = progress + '%';
+      if (header) header.classList.toggle('scrolled', scrollTop > 25);
+      if (backToTop) backToTop.classList.toggle('show', scrollTop > 350);
+    }
+
+    window.addEventListener('scroll', updateScrollUI, { passive: true });
+    updateScrollUI();
+
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Reveal elements as they enter the viewport
+    const revealElements = document.querySelectorAll(
+      '.section-head, .pillar-card, .guide-card, .extension-photo, ' +
+      '.counselor-card, .faq-item, .consult-box'
+    );
+
+    if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      revealElements.forEach((element, index) => {
+        element.classList.add('reveal');
+        element.style.transitionDelay = (index % 4) * 80 + 'ms';
+        revealObserver.observe(element);
+      });
+    } else {
+      revealElements.forEach((element) => element.classList.add('active'));
+    }
+
+    // Close guide modal with Escape key
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && modal.classList.contains('open')) {
+        closeModal();
+      }
+    });
+
+    // Form Konsultasi ke WhatsApp
+    document.getElementById('waConsultForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const nama = document.getElementById('namaPenanya').value.trim();
+      const topik = document.getElementById('topikKonsultasi').value;
+      const pesan = document.getElementById('isiPertanyaan').value.trim();
+
+      const textWA = `Halo Teh Mutiara, saya *${nama}* ingin berkonsultasi mengenai *${topik}*.\n\nPertanyaan/Kondisi:\n${pesan}`;
+      const urlWA = `https://wa.me/6283820646808?text=${encodeURIComponent(textWA)}`;
+      window.open(urlWA, '_blank', 'noopener');
+    });
+
+    const waForm = document.getElementById('waConsultForm');
+    if (waForm) {
+      waForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const nama = document.getElementById('namaPenanya').value.trim();
+        const topik = document.getElementById('topikKonsultasi').value;
+        const pesan = document.getElementById('isiPertanyaan').value.trim();
+
+        const textWA = `Halo Teh Mutiara, saya *${nama}* ingin berkonsultasi mengenai *${topik}*.\n\nPertanyaan/Kondisi:\n${pesan}`;
+        const urlWA = `https://wa.me/6283820646808?text=${encodeURIComponent(textWA)}`;
+
+        const win = window.open(urlWA, '_blank', 'noopener,noreferrer');
+        if (!win) {
+          window.location.href = urlWA;
+        }
+      });
+    }
+  </script>
+  <!-- <button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas">↑</button> -->
+</body>
+</html>
